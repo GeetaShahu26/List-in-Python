@@ -1,0 +1,7 @@
+#Silicing in Tuple of Python 
+
+t = ('G','E','E','T','A')
+print(t[::1])
+print(t[:1])
+print(t[1::])
+print(t[::-1])
