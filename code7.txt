@@ -1,0 +1,12 @@
+ls = [1,2,3,4,5]
+ans =[]
+
+for i in range(len(ls)):
+  pro = 1
+  for j in range(len(ls)):
+    if i==j:
+      pass
+    else:
+      pro*=ls[j]
+  ans.append(pro)
+print(ans)
