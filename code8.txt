@@ -1,0 +1,9 @@
+#find the number which is present in the list maximum times
+
+l = [11,22,44,22,11,33,33,22,22,22,22,66,77,88,11,44,55,33,11]
+max = 0
+for i in set(l):
+  if l.count(i)>max:
+    max = l.count(i)
+    data = i
+print(data,"->",max)
