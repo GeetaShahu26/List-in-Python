@@ -1,0 +1,7 @@
+#Another logic for the same if the logic of division is clear
+ls = [1,2,3,4,5]
+l=[]
+
+for i in ls:
+  l.append(120//i)
+print(l)
