@@ -1,0 +1,11 @@
+ls = []
+
+while True:
+  data = input("Enter the number: ")
+
+  if data == '':
+    break
+  else:
+    ls.append(int(data))
+
+print(ls)
