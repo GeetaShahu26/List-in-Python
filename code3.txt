@@ -1,0 +1,22 @@
+l=[]
+
+while True:
+  user_data = input("ENter the number: ")
+
+  if user_data == '':
+    break
+  else:
+    l.append(int(user_data))
+
+print(l)
+avg = sum(l)/len(l)
+print("avg ->",avg)
+
+for i in range(len(l)):
+
+  if l[i] > avg:
+    l[i] -= 5
+  else:
+    l[i] += 10
+
+print(l34)
