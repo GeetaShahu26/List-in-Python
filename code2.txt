@@ -1,0 +1,20 @@
+#define a empty list
+#take input from user
+#print list,min,max,avg,sum
+
+l=[]
+
+while True:
+
+  user_data = input("Enter the number: ")
+
+  if user_data == '':
+    break
+  else:
+    l.append(int(user_data))
+
+print(l)
+print("max ->",max(l))
+print("min ->",min(l))
+print("sum ->",sum(l))
+print("avg ->",sum(l)/len(l))
